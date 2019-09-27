@@ -1,4 +1,3 @@
-Welcome to the sql-commands wiki!
 ADD MR AND MS PREFIX BEFORE NAME AND DISPLAY AS FULLNAME
  -> SELECT
     ->       CASE
