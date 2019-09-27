@@ -9,6 +9,7 @@
     -> FROM student WHERE first_name LIKE 'A%';
 
 
-CALCULATE AGE 
+## CALCULATE AGE 
+
 ->SELECT (2019-YEAR(DOB)) AS AGE FROM STUDENT
 
